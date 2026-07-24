@@ -27,7 +27,7 @@ Para explorar la documentación técnica completa del proyecto, consulta los sig
 **Delfín Vision Lab** es una plataforma integral de inspección visual de calidad en tiempo real orientada a la clasificación geométrica y reconocimiento de patrones en piezas industriales y objetos estructurados.
 
 ### Contexto Académico e Investigación
-Este proyecto fue desarrollado en el marco del **Programa Delfín (XXIX Verano de la Investigación Científica y Tecnológica del Pacífico)** en la **Universidad Manuela Beltrán (UMB)**. Su objetivo central radica en demostrar que es posible alcanzar métricas de clasificación altamente precisas en entornos industriales restrictivos mediante el uso de **métodos deterministas y tradicionales de visión computacional**, prescindiendo completamente de arquitecturas de Deep Learning que demandan alto consumo energético e infraestructura GPU costosa.
+Este proyecto fue desarrollado en el marco del **Programa Delfín (XXXI Verano de la Investigación Científica y Tecnológica del Pacífico)** en la **Universidad Manuela Beltrán (UMB)**. Su objetivo central radica en demostrar que es posible alcanzar métricas de clasificación altamente precisas en entornos industriales restrictivos mediante el uso de **métodos deterministas y tradicionales de visión computacional**, prescindiendo completamente de arquitecturas de Deep Learning que demandan alto consumo energético e infraestructura GPU costosa.
 
 ### Impacto en el ODS 9 (Industria, Innovación e Infraestructura)
 Alineado con el **Objetivo de Desarrollo Sostenible 9 (ODS 9)** de la Organización de las Naciones Unidas (ONU), el proyecto impulsa la industrialización inclusiva y sostenible mediante:
