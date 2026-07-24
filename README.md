@@ -62,15 +62,15 @@ graph TD
         KNN["Clasificador KNN (k=5) + Filtro de Rechazo (Threshold)"]
     end
 
-    CamStream -->|HTTP Multipart / Base64| Endpoint
-    ConfigCtrl -->|threshold_distance| Endpoint
+    CamStream -->|"HTTP Multipart / Base64"| Endpoint
+    ConfigCtrl -->|"threshold_distance"| Endpoint
     Endpoint --> Preproc
     Preproc --> CropMask
     CropMask --> FE
-    FE -->|Vector Caracterizaciones (HOG_len + 7)| KNN
-    ModelLoader -->|Carga de classifier_knn.pkl| KNN
-    KNN -->|Clasificación: ACEPTADO / DESCONOCIDO| Endpoint
-    Endpoint -->|JSON Response + Bounding Box Render| UI
+    FE -->|"Vector Caracteristicas (1,771D)"| KNN
+    ModelLoader -->|"Carga de classifier_knn.pkl"| KNN
+    KNN -->|"Clasificacion: ACEPTADO / DESCONOCIDO"| Endpoint
+    Endpoint -->|"JSON Response + Bounding Box Render"| UI
 ```
 
 ---
